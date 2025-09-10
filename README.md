@@ -35,8 +35,8 @@ By combining churn prediction with customer segmentation, the project enables bu
    Loyal
    At Risk
    Dormant
-4.Final Recommendations – strategies to reduce churn and increase retention.
-5.Project Report (PDF available only for this project)
+4. Final Recommendations – strategies to reduce churn and increase retention.
+5. Project Report (PDF available only for this project)
 ---
 
 ## 🌟 Results & Highlights,Key Insights 
