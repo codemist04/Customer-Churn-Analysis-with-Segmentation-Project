@@ -32,9 +32,9 @@ By combining churn prediction with customer segmentation, the project enables bu
 1. Data Preprocessing – cleaning and preparing the dataset.
 2. Exploratory Data Analysis (EDA) – churn distribution, tenure, monthly charges, contract type analysis.
 3. Segmentation – categorized customers as:
-   Loyal
-   At Risk
-   Dormant
+   - Loyal
+   - At Risk
+   - Dormant
 4. Final Recommendations – strategies to reduce churn and increase retention.
 5. Project Report (PDF available only for this project)
 ---
